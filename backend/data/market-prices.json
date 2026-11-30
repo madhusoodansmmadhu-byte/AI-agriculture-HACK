@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "PRICE-001",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 22,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-002",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-003",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 23,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-004",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-005",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-006",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-007",
+    "vegetableId": "tomato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-008",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-009",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-010",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-011",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 27,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-012",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-013",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 28,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-014",
+    "vegetableId": "tomato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 27,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-015",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-016",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 27,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-017",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-018",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 28,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-019",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 29,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-020",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 28,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-021",
+    "vegetableId": "tomato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 30,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-022",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 30,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-023",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 31,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-024",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 30,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-025",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-026",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-027",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 33,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-028",
+    "vegetableId": "onion",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-029",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 28,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-030",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 30,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-031",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 31,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-032",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 30,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-033",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-034",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 33,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-035",
+    "vegetableId": "onion",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-036",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-037",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 33,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-038",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-039",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-040",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 35,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-041",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-042",
+    "vegetableId": "onion",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 36,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-043",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 23,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-044",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 22,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-045",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-046",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 23,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-047",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-048",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-049",
+    "vegetableId": "potato",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-050",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 22,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-051",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 23,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-052",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 22,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-053",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-054",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-055",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-056",
+    "vegetableId": "potato",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-057",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-058",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-059",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 24,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-060",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-061",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 25,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-062",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 27,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-063",
+    "vegetableId": "potato",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 26,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-064",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 48,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-065",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 49,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-066",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 51,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-067",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 49,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-068",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 53,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-069",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 54,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-070",
+    "vegetableId": "green-chilli",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 52,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-071",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 51,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-072",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 50,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-073",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 52,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-074",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 54,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-075",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 53,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-076",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 55,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-077",
+    "vegetableId": "green-chilli",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 54,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-078",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 52,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-079",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 54,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-080",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 55,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-081",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 53,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-082",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 56,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-083",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 57,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-084",
+    "vegetableId": "green-chilli",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 56,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-085",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 19,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-086",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 20,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-087",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 19,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-088",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 18,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-089",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 20,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-090",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 19,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-091",
+    "vegetableId": "cabbage",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 18,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-092",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 18,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-093",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 17,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-094",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 19,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-095",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 18,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-096",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 17,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-097",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 18,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-098",
+    "vegetableId": "cabbage",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 17,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-099",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 21,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-100",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 20,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-101",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 21,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-102",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 20,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-103",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 19,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-104",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 21,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-105",
+    "vegetableId": "cabbage",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 20,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-106",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-12",
+    "pricePerKg": 35,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-107",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-13",
+    "pricePerKg": 36,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-108",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-14",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-109",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-15",
+    "pricePerKg": 37,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-110",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-16",
+    "pricePerKg": 38,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-111",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-17",
+    "pricePerKg": 37,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-112",
+    "vegetableId": "carrot",
+    "market": "Shivamogga APMC",
+    "district": "Shivamogga",
+    "date": "2026-11-18",
+    "pricePerKg": 38,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-113",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-12",
+    "pricePerKg": 32,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-114",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-13",
+    "pricePerKg": 33,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-115",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-14",
+    "pricePerKg": 34,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-116",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-15",
+    "pricePerKg": 33,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-117",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-16",
+    "pricePerKg": 35,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-118",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-17",
+    "pricePerKg": 36,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-119",
+    "vegetableId": "carrot",
+    "market": "Mysuru APMC",
+    "district": "Mysuru",
+    "date": "2026-11-18",
+    "pricePerKg": 35,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-120",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-12",
+    "pricePerKg": 36,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-121",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-13",
+    "pricePerKg": 37,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-122",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-14",
+    "pricePerKg": 38,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-123",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-15",
+    "pricePerKg": 37,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-124",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-16",
+    "pricePerKg": 39,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-125",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-17",
+    "pricePerKg": 40,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  },
+  {
+    "id": "PRICE-126",
+    "vegetableId": "carrot",
+    "market": "Yeshwanthpur APMC",
+    "district": "Bengaluru",
+    "date": "2026-11-18",
+    "pricePerKg": 39,
+    "source": "Simulated dataset for hackathon demonstration.",
+    "status": "DEMO"
+  }
+]

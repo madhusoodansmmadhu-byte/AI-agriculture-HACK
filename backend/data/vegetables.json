@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "image": "/assets/images/tomato.svg"
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "image": "/assets/images/onion.svg"
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "image": "/assets/images/potato.svg"
+  },
+  {
+    "id": "green-chilli",
+    "name": "Green chilli",
+    "image": "/assets/images/green-chilli.svg"
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "image": "/assets/images/cabbage.svg"
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "image": "/assets/images/carrot.svg"
+  }
+]
